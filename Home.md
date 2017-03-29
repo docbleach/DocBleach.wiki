@@ -44,9 +44,9 @@ Well, the sanitation process depends on the file format.
 
 As of today, we do support:
 
-- [Office Documents](Office_Documents) (`.doc`, `.docx`, `.xls`, `.xlsx`, ...)
-- [PDF Files](PDF_Files) (`.pdf`)
-- [RTF Files](RTF_Files) (`.rtf`)
+- [Office Documents](Office-Documents) (`.doc`, `.docx`, `.xls`, `.xlsx`, ...)
+- [PDF Files](PDF-Files) (`.pdf`)
+- [RTF Files](RTF-Files) (`.rtf`)
 
 We remove what we consider to be potential threats. Macros, JavaScript, embedded
 objects.
