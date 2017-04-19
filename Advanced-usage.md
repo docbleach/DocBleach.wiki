@@ -111,5 +111,5 @@ $ java -jar docbleach.jar -in ./original.pdf -out - -json > ./sane.pdf 2>&1
 Enjoy! 😄 
 
 
-[gh-api]: https://github.com/docbleach/DocBleach/tree/master/api/src/v0.0.4/java/xyz/docbleach/api
+[gh-api]: https://github.com/docbleach/DocBleach/tree/v0.0.4/api/src/main/java/xyz/docbleach/api
 [gh-service-bleach]: https://github.com/docbleach/DocBleach/blob/v0.0.4/module/module-office/src/main/resources/META-INF/services/xyz.docbleach.api.bleach.Bleach
